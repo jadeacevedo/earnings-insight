@@ -39,27 +39,7 @@ as SEC data.
 
 ## Screenshots and images
 
-Put screenshots, diagrams, or other project images in [`docs/images/`](docs/images/).
-Use descriptive filenames such as `python-dashboard.png` and
-`excel-dashboard.png`. Then add or uncomment the corresponding Markdown below.
 
-<!--
-![Python dashboard overview](docs/images/python-dashboard.png)
-*Python dashboard showing Q3 key metrics, scorecard, and growth charts.*
-
-![Excel report overview](docs/images/excel-dashboard.png)
-*Excel report showing the formatted scorecard and charts.*
--->
-
-To add another image, copy the file into `docs/images/` and add a Markdown
-image link:
-
-```markdown
-![Short description of image](docs/images/your-image-name.png)
-```
-
-Keep image files reasonably sized and avoid including private information in
-screenshots (for example, personal contact details).
 
 ## Requirements and installation
 
